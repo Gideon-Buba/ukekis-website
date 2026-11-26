@@ -39,7 +39,7 @@ export default function WorkInProgress() {
             transition={{ delay: 0.4 }}
             className="text-lg sm:text-xl text-gray-600 mb-8 max-w-lg mx-auto"
           >
-            We're building something amazing! This page is currently under construction.
+            We&apos;re building something amazing! This page is currently under construction.
           </motion.p>
         </motion.div>
 

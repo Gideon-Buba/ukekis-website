@@ -1,1 +1,39 @@
 @import "tailwindcss";
+
+/* Brand palette, matching the app (ColorManager.primary = #19796B). */
+@theme {
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: #eef8f6;
+  --color-brand-100: #d5eee9;
+  --color-brand-200: #abdcd3;
+  --color-brand-300: #77c3b6;
+  --color-brand-400: #43a595;
+  --color-brand-500: #258a7a;
+  --color-brand: #19796b;
+  --color-brand-700: #145f55;
+  --color-brand-800: #114c45;
+  --color-brand-900: #0d3a35;
+
+  --color-ink: #1f2a28;
+  --color-sand: #f6f5f1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+}
+
+/* Section anchors land below the sticky header. */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,20 +1,25 @@
-import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import HowItWorks from "./components/HowItWorks";
-import WhyChooseUs from "./components/WhyChooseUs";
-import FeatureCTA from "./components/FeatureCTA";
-import WhatWeOffer from "./components/WhatWeOffer";
-import AnimationWrapper from "./components/AnimationWrapper";
+import Features from "./components/Features";
+import Safety from "./components/Safety";
+import ForBusiness from "./components/ForBusiness";
+import Faq from "./components/Faq";
+import Download from "./components/Download";
+import { ScreensProvider } from "./components/PhoneFrame";
+import { availableScreens } from "./lib/available-screens";
 
 export default function Home() {
   return (
-    <AnimationWrapper>
-      <Navbar />
-      <Hero />
-      <HowItWorks />
-      <WhyChooseUs />
-      <WhatWeOffer />
-      <FeatureCTA />
-    </AnimationWrapper>
+    <ScreensProvider available={availableScreens()}>
+      <main>
+        <Hero />
+        <HowItWorks />
+        <Features />
+        <Safety />
+        <ForBusiness />
+        <Faq />
+        <Download />
+      </main>
+    </ScreensProvider>
   );
 }
