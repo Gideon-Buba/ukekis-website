@@ -11,8 +11,8 @@ export default function Download() {
             Get Ukekis on your phone
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-white/80">
-            Coming soon to the App Store and Google Play. Book, buy and sell
-            with businesses near you.
+            Now on the App Store, and coming soon to Google Play. Book, buy
+            and sell with businesses near you.
           </p>
           <div className="mt-8 flex justify-center">
             <StoreButtons dark={false} />

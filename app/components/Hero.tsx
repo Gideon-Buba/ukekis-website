@@ -56,7 +56,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-medium text-brand ring-1 ring-brand-100"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-            Coming soon to iPhone and Android
+            Now on iPhone, coming soon to Android
           </motion.span>
 
           <motion.h1

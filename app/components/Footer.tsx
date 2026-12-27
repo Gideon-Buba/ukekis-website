@@ -35,6 +35,7 @@ export default function Footer() {
         <FooterCol title="Legal">
           <FooterLink href="/terms">Terms &amp; Conditions</FooterLink>
           <FooterLink href="/privacy">Privacy Policy</FooterLink>
+          <FooterLink href="/delete-account">Delete your account</FooterLink>
         </FooterCol>
       </div>
 
