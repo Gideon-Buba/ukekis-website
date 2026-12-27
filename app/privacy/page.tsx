@@ -1,3 +1,15 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SUPPORT_EMAIL } from "../lib/site";
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description: "How Ukekis collects, uses, stores and protects your information.",
+};
+
+/** Change this only when the wording below changes. */
+const LAST_UPDATED = "27 December 2026";
+
 export default function PrivacyPolicy() {
   return (
     <main className="min-h-screen bg-white px-6 py-20">
@@ -8,7 +20,7 @@ export default function PrivacyPolicy() {
             Privacy Policy
           </h1>
           <p className="text-sm text-gray-500">
-            Last updated: {new Date().toLocaleDateString()}
+            Last updated: {LAST_UPDATED}
           </p>
         </header>
 
@@ -92,8 +104,17 @@ export default function PrivacyPolicy() {
           <p>
             We retain personal data only for as long as necessary to provide our
             services, resolve disputes, enforce agreements, and meet legal
-            obligations. Upon account deletion, personal data is removed or
-            anonymized unless retention is legally required.
+            obligations.
+          </p>
+          <p className="mt-3">
+            When you delete your account, we remove your profile details. We
+            keep records of past orders, payments, bookings and reviews,
+            including delivery details, notes and messages, for accounting,
+            legal and fraud prevention purposes. See{" "}
+            <Link className="underline" href="/delete-account">
+              what we delete and keep
+            </Link>
+            .
           </p>
         </Section>
 
@@ -108,8 +129,16 @@ export default function PrivacyPolicy() {
         <Section title="8. Your Rights">
           <p>
             You have the right to access, update, or request deletion of your
-            personal data, and to manage notification preferences. Requests may
-            be submitted through our support channels.
+            personal data, and to manage notification preferences. To make a
+            request, email{" "}
+            <a className="underline" href={`mailto:${SUPPORT_EMAIL}`}>
+              {SUPPORT_EMAIL}
+            </a>
+            . You can also{" "}
+            <Link className="underline" href="/delete-account">
+              delete your account
+            </Link>
+            .
           </p>
         </Section>
 
@@ -130,7 +159,11 @@ export default function PrivacyPolicy() {
         <Section title="11. Contact Us">
           <p>
             If you have questions about this Privacy Policy or how your data is
-            handled, please contact us via our official support channels.
+            handled, email us at{" "}
+            <a className="underline" href={`mailto:${SUPPORT_EMAIL}`}>
+              {SUPPORT_EMAIL}
+            </a>
+            .
           </p>
         </Section>
 

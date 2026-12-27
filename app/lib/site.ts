@@ -7,9 +7,9 @@ export const SUPPORT_EMAIL = "support@ukekis.com";
 export const SUPPORT_PHONE = "+2348187909619";
 export const SUPPORT_PHONE_DISPLAY = "+234 818 790 9619";
 
-/** Neither store listing is live yet. Set the URLs when they are. */
+/** A null link shows "Coming soon". Set the Google Play URL when it is live. */
 export const STORE_LINKS: { appStore: string | null; googlePlay: string | null } = {
-  appStore: null,
+  appStore: "https://apps.apple.com/app/id6759455757",
   googlePlay: null,
 };
 
@@ -135,6 +135,6 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "When can I download it?",
-    a: "Ukekis is coming soon to the App Store and Google Play. The download buttons on this page will go live the moment it's available.",
+    a: "Ukekis is on the App Store for iPhone now. The Android app is coming soon to Google Play.",
   },
 ];
